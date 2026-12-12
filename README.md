@@ -15,4 +15,4 @@
 
 ## اعتمادات الموسيقى
 
-- **كونكورد السلام: فيلم الفندق**: الموسيقى من Kevin MacLeod (incompetech.com)، بترخيص [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+- **كونكورد السلام: فيلم الفندق**: الموسيقى: «Infinite Perspective» لـ Kevin MacLeod (incompetech.com)، بترخيص [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)، ورابط المقطوعة https://incompetech.com/wordpress/2015/04/infinite-perspective/
